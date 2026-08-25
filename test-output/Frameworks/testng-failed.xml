@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Frameworks]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="DataDriven(failed)">
+    <classes>
+      <class name="DriverFacotry.DataDrivenFramwork">
+        <methods>
+          <include name="verifyRegister"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- DriverFacotry.DataDrivenFramwork -->
+    </classes>
+  </test> <!-- DataDriven(failed) -->
+  <test thread-count="5" name="KeywordDriven(failed)">
+    <classes>
+      <class name="DriverFacotry.KeyWordDriverScript">
+        <methods>
+          <include name="startTest"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- DriverFacotry.KeyWordDriverScript -->
+    </classes>
+  </test> <!-- KeywordDriven(failed) -->
+  <test thread-count="5" name="BridgingTech(failed)">
+    <classes>
+      <class name="DriverFacotry.bridgingTech">
+        <methods>
+          <include name="verifyLogin"/>
+          <include name="verifyRegister"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- DriverFacotry.bridgingTech -->
+    </classes>
+  </test> <!-- BridgingTech(failed) -->
+</suite> <!-- Failed suite [Frameworks] -->

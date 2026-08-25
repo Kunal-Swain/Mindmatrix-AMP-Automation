@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="5" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Number of rows: 7]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[Register success]]>
+    </line>
+    <line>
+      <![CDATA[5 : 10]]>
+    </line>
+    <line>
+      <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success:]]>
+    </line>
+    <line>
+      <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+    </line>
+    <line>
+      <![CDATA[Branch created successful: New Branch with id 3 created Sucessfully New Branch with]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success:]]>
+    </line>
+    <line>
+      <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+    </line>
+    <line>
+      <![CDATA[Branch created successful: Branch updated Sucessfully Branch updated]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success:]]>
+    </line>
+    <line>
+      <![CDATA[5 : 10]]>
+    </line>
+    <line>
+      <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success:]]>
+    </line>
+    <line>
+      <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+    </line>
+    <line>
+      <![CDATA[Branch created successful: New Branch with id 4 created Sucessfully New Branch with]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success:]]>
+    </line>
+    <line>
+      <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+    </line>
+    <line>
+      <![CDATA[Branch created successful: Branch updated Sucessfully Branch updated]]>
+    </line>
+    <line>
+      <![CDATA[Logout Success:]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2024-01-27T09:13:08Z" name="Frameworks" finished-at="2024-01-27T09:16:11Z" duration-ms="182182">
+    <groups>
+    </groups>
+    <test started-at="2024-01-27T09:13:08Z" name="DataDriven" finished-at="2024-01-27T09:14:10Z" duration-ms="61517">
+      <class name="DriverFacotry.DataDrivenFramwork">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DriverFacotry.DataDrivenFramwork@18df8434]" started-at="2024-01-27T09:13:08Z" name="setUp" finished-at="2024-01-27T09:13:27Z" duration-ms="18246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyRegister()[pri:0, instance:DriverFacotry.DataDrivenFramwork@18df8434]" started-at="2024-01-27T09:13:27Z" name="verifyRegister" finished-at="2024-01-27T09:14:09Z" duration-ms="42690" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Number of rows: 7]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+            <line>
+              <![CDATA[Register success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyRegister -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:DriverFacotry.DataDrivenFramwork@18df8434]" started-at="2024-01-27T09:14:09Z" name="tearDown" finished-at="2024-01-27T09:14:10Z" duration-ms="550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DriverFacotry.DataDrivenFramwork -->
+    </test> <!-- DataDriven -->
+    <test started-at="2024-01-27T09:14:11Z" name="KeywordDriven" finished-at="2024-01-27T09:15:12Z" duration-ms="61031">
+      <class name="DriverFacotry.KeyWordDriverScript">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DriverFacotry.KeyWordDriverScript@6b58b9e9]" started-at="2024-01-27T09:14:11Z" name="setUp" finished-at="2024-01-27T09:14:20Z" duration-ms="9141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="startTest()[pri:0, instance:DriverFacotry.KeyWordDriverScript@6b58b9e9]" started-at="2024-01-27T09:14:20Z" name="startTest" finished-at="2024-01-27T09:15:11Z" duration-ms="51319" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[5 : 10]]>
+            </line>
+            <line>
+              <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success:]]>
+            </line>
+            <line>
+              <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+            </line>
+            <line>
+              <![CDATA[Branch created successful: New Branch with id 3 created Sucessfully New Branch with]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success:]]>
+            </line>
+            <line>
+              <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+            </line>
+            <line>
+              <![CDATA[Branch created successful: Branch updated Sucessfully Branch updated]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success:]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:DriverFacotry.KeyWordDriverScript@6b58b9e9]" started-at="2024-01-27T09:15:11Z" name="tearDown" finished-at="2024-01-27T09:15:12Z" duration-ms="571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DriverFacotry.KeyWordDriverScript -->
+    </test> <!-- KeywordDriven -->
+    <test started-at="2024-01-27T09:15:12Z" name="HybridFramework" finished-at="2024-01-27T09:16:07Z" duration-ms="55017">
+      <class name="DriverFacotry.HybridDriverScript">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DriverFacotry.HybridDriverScript@3ddc6915]" started-at="2024-01-27T09:15:12Z" name="setUp" finished-at="2024-01-27T09:15:19Z" duration-ms="7100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="startTest()[pri:0, instance:DriverFacotry.HybridDriverScript@3ddc6915]" started-at="2024-01-27T09:15:19Z" name="startTest" finished-at="2024-01-27T09:16:06Z" duration-ms="47521" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[5 : 10]]>
+            </line>
+            <line>
+              <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success:]]>
+            </line>
+            <line>
+              <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+            </line>
+            <line>
+              <![CDATA[Branch created successful: New Branch with id 4 created Sucessfully New Branch with]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success:]]>
+            </line>
+            <line>
+              <![CDATA[Login Success: adminflow http://primusbank.qedgetech.com/adminflow.aspx]]>
+            </line>
+            <line>
+              <![CDATA[Branch created successful: Branch updated Sucessfully Branch updated]]>
+            </line>
+            <line>
+              <![CDATA[Logout Success:]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:DriverFacotry.HybridDriverScript@3ddc6915]" started-at="2024-01-27T09:16:06Z" name="tearDown" finished-at="2024-01-27T09:16:07Z" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DriverFacotry.HybridDriverScript -->
+    </test> <!-- HybridFramework -->
+    <test started-at="2024-01-27T09:16:07Z" name="BridgingTech" finished-at="2024-01-27T09:16:11Z" duration-ms="3878">
+      <class name="DriverFacotry.bridgingTech">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DriverFacotry.bridgingTech@a307a8c]" started-at="2024-01-27T09:16:07Z" name="setUp" finished-at="2024-01-27T09:16:10Z" duration-ms="3577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:DriverFacotry.bridgingTech@a307a8c]" started-at="2024-01-27T09:16:10Z" name="tearDown" finished-at="2024-01-27T09:16:11Z" duration-ms="301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DriverFacotry.bridgingTech -->
+    </test> <!-- BridgingTech -->
+  </suite> <!-- Frameworks -->
+</testng-results>
